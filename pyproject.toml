@@ -3,6 +3,8 @@ name = "cleantune"
 version = "0.1.0"
 description = "Confident learning for fine-tuning data: find flipped and noisy labels before you train"
 readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
 authors = [
     { name = "Matt", email = "mturk@berkeley.edu" }
 ]
